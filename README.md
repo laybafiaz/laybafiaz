@@ -11,7 +11,7 @@ I have **6+ years of experience** working across multilingual NLP, large languag
 <p>
   <a href="https://www.linkedin.com/in/layba-fiaz/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://scholar.google.com/citations?user=FXGX0V8AAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-Research-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
-  <a href="https://laybafiaz.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-6C5CE7?style=for-the-badge&logo= About.me&logoColor=white" alt="Portfolio"></a>
+  <a href="https://laybafiaz.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-6C5CE7?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://github.com/laybafiaz"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
