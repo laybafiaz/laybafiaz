@@ -30,12 +30,23 @@ I have **6+ years of experience** working across multilingual NLP, large languag
 | **Evaluation & Research** | LLM evaluation, retrieval quality, benchmarking, experimentation |
 | **AI Systems Engineering** | Python services, APIs, containerized applications, cloud deployment, CI/CD |
 
-## 🧪 Research & Open Source
+## 🧪 Research, Datasets & Open Source
 
-### Urdu Language Technologies
+### Urdu Language Model Research
 
 - **UrduLLaMA:** Research on continual pre-training and instruction tuning for Urdu language models.
 - **Urdu LLM Resources:** Open-source collection of datasets, models, benchmarks, and tools for Urdu language model development.
+
+### Urdu Benchmark Dataset Contributions
+
+Contributed to Urdu-language benchmark dataset initiatives at Traversaal.ai, spanning mathematical reasoning, commonsense reasoning, and science question answering.
+
+| Dataset | Focus | Resource |
+|:--|:--|:--|
+| **MGSM Urdu** | Multilingual grade-school mathematics reasoning | [large-traversaal](https://huggingface.co/datasets/large-traversaal/mgsm_urdu_final) · [nassimjp mirror](https://huggingface.co/datasets/nassimjp/mgsm_urdu_final) |
+| **CommonSenseQA Urdu** | Commonsense question answering | [Hugging Face](https://huggingface.co/datasets/large-traversaal/commonsenseqa_urdu_final) |
+| **OpenBookQA Urdu** | Open-book science question answering | [Hugging Face](https://huggingface.co/datasets/large-traversaal/openbookqa_urdu_final) |
+| **Math500 Urdu** | Mathematical problem solving | [Hugging Face](https://huggingface.co/datasets/large-traversaal/math500_urdu_final) |
 
 <p>
   <a href="https://github.com/laybafiaz/urdu-llm-resources"><img src="https://img.shields.io/badge/Explore-Urdu%20LLM%20Resources-2E8B57?style=for-the-badge&logo=github&logoColor=white" alt="Urdu LLM Resources"></a>
