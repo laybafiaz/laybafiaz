@@ -29,6 +29,7 @@ My work spans **LLM applications, Retrieval-Augmented Generation (RAG), agentic 
 ### Connect With Me
 
 - LinkedIn: [@layba-fiaz](https://www.linkedin.com/in/layba-fiaz/)
+- Google Scholar: [View Publications](https://scholar.google.com/citations?user=FXGX0V8AAAAJ&hl=en)
 - Portfolio: [laybafiaz.github.io](https://laybafiaz.github.io)
 - GitHub: [@laybafiaz](https://github.com/laybafiaz)
 
