@@ -88,14 +88,6 @@ Contributed to Urdu-language benchmark dataset initiatives at Traversaal.ai, spa
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-## 💼 Professional Experience
-
-- **AI Engineer** — Devsinc
-- **AI Engineer** — 10Pearls
-- **Research Fellow** — Traversaal.ai
-- **Machine Learning Engineer** — Center for Language Engineering (CLE)
-
-My work has included enterprise AI platforms, document automation, labour market intelligence, agentic engineering workflows, production RAG systems, and Urdu NLP research.
 
 ---
 
