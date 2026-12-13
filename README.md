@@ -26,19 +26,9 @@ I have **6+ years of experience** across applied research and software engineeri
 ### [Urdu LLM Resources](https://github.com/traversaal-ai/urdu-llm-resources)
 Contributed to an open-source resource collection for Urdu language model development. The repository organizes datasets, models, benchmarks, and tools across pre-training, instruction tuning, evaluation, and inference.
 
-**My contribution:** [View my commit](https://github.com/traversaal-ai/urdu-llm-resources/commit/b4d704abfe8e3a79bf139f9fb6ddbe77ea9bf4f5).
-
 ### Urdu Language Model Research
 Worked on Urdu LLM research involving continual pre-training, instruction tuning, data preparation, and model evaluation. See my [Google Scholar profile](https://scholar.google.com/citations?user=FXGX0V8AAAAJ&hl=en) for research publications.
 
-## Professional Experience
-
-| Role | Organization | Period |
-|---|---|---|
-| **AI Engineer** | Devsinc | Oct 2025 – Present |
-| **AI Engineer** | 10Pearls | Jul 2023 – Sep 2025 |
-| **Research Fellow** | Traversaal.ai | Sep 2022 – Jun 2023 |
-| **Machine Learning Engineer** | Center for Language Engineering (CLE) | Feb 2020 – May 2022 |
 
 ## Technical Toolkit
 
